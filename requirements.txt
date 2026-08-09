@@ -3,5 +3,5 @@ uvicorn
 python-multipart
 edge-tts
 googletrans-py
-moviepy
+moviepy==1.0.3
 pydub
