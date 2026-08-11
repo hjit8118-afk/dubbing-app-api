@@ -3,7 +3,7 @@ uvicorn
 python-multipart
 edge-tts
 googletrans==3.1.0a0
-moviepy
+moviepy==1.0.3
 openai-whisper
 scipy
 numpy
